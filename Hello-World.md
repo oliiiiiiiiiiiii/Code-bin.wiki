@@ -14,3 +14,7 @@ List of all the languages I have done till now I have done till now :
 9. C
 10. Golang
 11. Rust
+12. R
+13. F#
+14. Bash
+15. Basic
