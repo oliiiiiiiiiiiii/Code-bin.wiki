@@ -1,1 +1,1 @@
-Please help us by contributing to this repo and consider starring this repo.
+Please help us by contributing and consider starring this repo.
